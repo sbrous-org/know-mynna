@@ -154,7 +154,7 @@
     <div class="sec-head">
       <p class="eyebrow">How it works</p>
       <h2 id="how-h">From “we should go somewhere” to a day-by-day plan, in minutes</h2>
-      <p class="sub">Watch a group of friends plan a Meghalaya trip, start to finish.</p>
+      <p class="sub">Watch a group of friends pick their moods and plan a Meghalaya trip, start to finish.</p>
     </div>
 
     <div class="demo" id="demo" aria-label="Animated walkthrough of planning a trip with Mynna">
@@ -163,9 +163,10 @@
         <ol class="steps" id="steps" aria-label="Walkthrough steps">
           <li><button type="button" data-i="0" data-cap="Open the link. A private session is ready in a second, no account."><span class="num"><i>1</i></span><span class="kick">Step 1</span><span class="lab">Start a trip</span></button></li>
           <li><button type="button" data-i="1" data-cap="Share a private invite link. Anyone with just the code has to knock, and you approve."><span class="num"><i>2</i></span><span class="kick">Step 2</span><span class="lab">Invite your friends</span></button></li>
-          <li><button type="button" data-i="2" data-cap="Everyone picks a mood, then talks at once. Mynna reads it all and answers from a curated guide, with sources."><span class="num"><i>3</i></span><span class="kick">Step 3</span><span class="lab">Chat like normal</span></button></li>
-          <li><button type="button" data-i="3" data-cap="Stops land in a shared day-by-day itinerary that updates live on every phone."><span class="num"><i>4</i></span><span class="kick">Step 4</span><span class="lab">Watch the plan build</span></button></li>
-          <li><button type="button" data-i="4" data-cap="Directions on every stop, a printable plan, and a heads-up on permits and seasons."><span class="num"><i>5</i></span><span class="kick">Destination</span><span class="lab">Take it with you</span></button></li>
+          <li><button type="button" data-i="2" data-cap="Everyone taps their mood: thrill, peace, family, culture, wildlife, food and more. Mynna plans for the whole group."><span class="num"><i>3</i></span><span class="kick">Step 3</span><span class="lab">Pick your mood</span></button></li>
+          <li><button type="button" data-i="3" data-cap="Talk like normal. Mynna answers when you ask it, from a curated guide, with sources."><span class="num"><i>4</i></span><span class="kick">Step 4</span><span class="lab">Chat like normal</span></button></li>
+          <li><button type="button" data-i="4" data-cap="Stops land in a shared day-by-day itinerary that updates live on every phone."><span class="num"><i>5</i></span><span class="kick">Step 5</span><span class="lab">Watch the plan build</span></button></li>
+          <li><button type="button" data-i="5" data-cap="Directions on every stop, a printable plan, and a heads-up on permits and seasons."><span class="num"><i>6</i></span><span class="kick">Destination</span><span class="lab">Take it with you</span></button></li>
         </ol>
         <div class="trav" id="trav" aria-hidden="true"></div>
       </div>
@@ -180,68 +181,74 @@
             <i class="blob1"></i><i class="blob2"></i>
 
             <header>
-              <span class="brand"><svg class="logo-bird" viewBox="0 0 100 100" aria-hidden="true"><use href="#myna-icon"/></svg>Mynna<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><use href="#a-chev"/></svg><i class="tap" data-fx="none" data-t="4.9" data-out="5.5" data-tw="s .4 1.25 4.9 .6;o .9 0 4.9 .6"></i></span>
-              <span class="sp"></span>
+              <span class="brand"><svg class="logo-bird" viewBox="0 0 100 100" aria-hidden="true"><use href="#myna-icon"/></svg><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><use href="#a-chev"/></svg><i class="tap" data-fx="none" data-t="4.9" data-out="5.5" data-tw="s .4 1.25 4.9 .6;o .9 0 4.9 .6"></i></span>
+              <nav class="tabs"><span data-on="0 30.6">Chat</span><span data-on="30.6">Plan<i class="tap" data-fx="none" data-t="30.0" data-out="30.6" data-tw="s .4 1.25 30.0 .6;o .9 0 30.0 .6"></i></span></nav>
               <span class="people">
-                <span class="av on" style="background:#2a7ab0">R</span>
+                <span class="av on" style="background:#2a7ab0">R<svg class="crown" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17 3 7l5 4 4-6 4 6 5-4-2 10z"/></svg></span>
                 <span class="av on" style="background:#1a6b4d" data-t="8.8" data-d=".4" data-fx="pop" data-keep>A</span>
                 <span class="av on" style="background:#6b5bd2" data-t="9.6" data-d=".4" data-fx="pop" data-keep>M</span>
               </span>
             </header>
-            <nav class="tabs"><span data-on="0 22.6">Chat</span><span data-on="22.6">Plan<i class="tap" data-fx="none" data-t="22.0" data-out="22.6" data-tw="s .4 1.25 22 .6;o .9 0 22 .6"></i></span><i class="ind" data-tw="x 0 180 22.5 .45"></i></nav>
+            <div class="mbar" data-t="15.8" data-d=".3" data-fx="fade" data-out="30.6" data-outd=".1"><b>Trip mood: <span data-out="16.9" data-outd=".05">1 of 3 picked</span><span data-t="16.9" data-out="17.7" data-outd=".05" data-fx="none">2 of 3 picked</span><span data-t="17.7" data-fx="none">3 of 3 picked</span> ▾</b><b class="edit">Edit mine</b></div>
 
             <main>
               <!-- CHAT -->
-              <section class="pane" data-out="22.8" data-outd=".3" data-fx="none">
-                <div class="msgwrap"><div class="msgs" data-tw="y 0 -60 13.4 .6;y -60 -105 16.2 .6;y -105 -150 17.9 2.4;y -150 -190 20.4 .5">
+              <section class="pane" data-out="30.8" data-outd=".3" data-fx="none">
+                <div class="msgwrap"><div class="msgs" data-tw="y 0 -250 12.6 .8;y -250 -560 13.4 .7;y -520 0 15.6 .05;y 0 -60 23.1 .6;y -60 -120 24.2 .6;y -120 -250 25.9 2.4;y -250 -330 28.4 .5">
                   <div class="m sys" data-t="8.8" data-d=".35">Arjun joined</div>
                   <div class="m sys" data-t="9.6" data-d=".35">Meera joined</div>
-                  <div class="m me" data-t="12.2" data-d=".4"><div class="bubble"><small>Riya (you)</small>Picked: Wildlife and nature, Food and markets</div></div>
-                  <div class="m other" data-t="13.7" data-d=".4"><span class="avatar person" style="background:#1a6b4d">A</span><div class="bubble"><small>Arjun</small>3 days in March, and can we fit Dawki? A boat ride on that clear river!</div></div>
-                  <div class="m other" data-t="15.1" data-d=".4"><span class="avatar person" style="background:#6b5bd2">M</span><div class="bubble"><small>Meera</small>Cafés in Shillong too ☕</div></div>
-                  <div class="m bot" data-t="16.4" data-out="17.9" data-outd=".05" data-d=".4"><svg class="avatar" viewBox="0 0 100 100" aria-hidden="true"><use href="#myna-icon"/></svg><div class="bubble"><small>Mynna</small><span class="dots"><span></span><span></span><span></span></span></div></div>
-                  <div class="m bot" data-t="17.9" data-d=".3" data-fx="fade"><svg class="avatar" viewBox="0 0 100 100" aria-hidden="true"><use href="#myna-icon"/></svg><div class="bubble"><small>Mynna</small><span data-t="17.9" data-type="March is a good time for Meghalaya. For three days: Shillong first, Cherrapunji&#39;s falls next, then Dawki with Mawlynnong, about 3 hours out." data-cps="62"></span><div class="chips" data-t="20.3" data-d=".4"><span class="cite">Dawki · verified 2026-10</span><span class="cite">Mawlynnong · verified 2026-10</span><span class="cite">Cherrapunji · verified 2026-10</span></div></div></div>
-                  <div class="m sys" data-t="21.2" data-d=".35">Plan updated: 3 days, 6 stops</div>
+                  <div class="wcard" data-t="3.8" data-d=".5" data-out="15.6" data-outd=".1"><h2>Welcome to Mynna</h2><p class="lead">I plan trips around Northeast India with your group. Tell me the mood and I'll build a plan you can all change. Everyone can add their own.</p>
+                    <p class="mq">What mood are you in? <small>pick any</small></p><div class="mtiles"><div class="mtile"><b>Thrill and adventure</b><span>Treks, rafting, jungle safaris</span></div><div class="mtile"><b>Peace and slow travel</b><span>Quiet lakes, tea gardens, no rush</span></div><div class="mtile"><b>Family time</b><span>Easy days, fine for kids and elders</span></div><div class="mtile"><b>Party and music</b><span>Live gigs, city nights, festivals</span></div><div class="mtile"><b>Romance</b><span>Misty hills, river sunsets, cosy stays</span></div><div class="mtile"><b>Culture and heritage</b><span>Monasteries, villages, local life</span></div><div class="mtile" data-on="11.2"><b>Wildlife and nature</b><span>Rhinos, birds, waterfalls</span><i class="tap" style="left:50%;top:50%" data-fx="none" data-t="11.0" data-out="11.6" data-tw="s .4 1.25 11.0 .6;o .9 0 11.0 .6"></i></div><div class="mtile"><b>Spiritual</b><span>Temples, monasteries, pilgrimage</span></div><div class="mtile" data-on="12.1"><b>Food and markets</b><span>Local kitchens, tea, street food</span><i class="tap" style="left:50%;top:50%" data-fx="none" data-t="11.9" data-out="12.5" data-tw="s .4 1.25 11.9 .6;o .9 0 11.9 .6"></i></div><div class="mtile"><b>Surprise me</b><span>A balanced mix of the best</span></div></div>
+                    <p class="mq">Who is travelling?</p><div class="mpills"><span class="mpill">Solo</span><span class="mpill">Couple</span><span class="mpill">Friends</span><span class="mpill">Family with kids</span><span class="mpill">With elders</span></div>
+                    <p class="mq">Pace</p><div class="mpills"><span class="mpill">Relaxed</span><span class="mpill" data-on="13.5"><i class="tap" style="left:50%;top:50%" data-fx="none" data-t="13.3" data-out="13.9" data-tw="s .4 1.25 13.3 .6;o .9 0 13.3 .6"></i>Balanced</span><span class="mpill">Packed</span></div>
+                    <p class="mq">How long, and when? <small>optional</small></p><div class="mrow2"><div class="mfield">Days<div class="sel"><span data-out="14.4" data-outd=".05">Not sure yet</span><span data-t="14.4" data-fx="none">3</span></div></div><div class="mfield">Month<div class="sel"><span data-out="14.8" data-outd=".05">Not sure yet</span><span data-t="14.8" data-fx="none">March</span></div></div></div>
+                    <div class="go" data-on="11.2 15.9"><span data-out="11.2" data-outd=".05">Pick a mood to start</span><span data-t="11.2" data-out="12.1" data-outd=".05" data-fx="none">Plan for wildlife</span><span data-t="12.1" data-fx="none">Plan for wildlife and food</span><i class="tap" style="left:50%;top:50%" data-fx="none" data-t="15.3" data-out="15.9" data-tw="s .4 1.25 15.3 .6;o .9 0 15.3 .6"></i></div>
+                    <p class="skip">Skip, I'll just ask</p></div>
+                  <div class="m me" data-t="15.8" data-d=".35"><div class="bubble"><small>Riya (you)</small>Picked: Wildlife and nature, Food and markets</div></div>
+                  <div class="m other" data-t="16.9" data-d=".35"><span class="avatar person" style="background:#1a6b4d">A</span><div class="bubble"><small>Arjun</small>Picked: Culture and heritage</div></div>
+                  <div class="m other" data-t="17.7" data-d=".35"><span class="avatar person" style="background:#6b5bd2">M</span><div class="bubble"><small>Meera</small>Picked: Peace and slow travel</div></div>
+                  <div class="m me" data-t="20.2" data-d=".4"><div class="bubble"><small>Riya (you)</small>@Mynna can we fit Dawki in 3 days? A boat ride on that clear river!</div></div>
+                  <div class="m other" data-t="21.7" data-d=".4"><span class="avatar person" style="background:#1a6b4d">A</span><div class="bubble"><small>Arjun</small>Yes, the Dawki boat ride! 🚣</div></div>
+                  <div class="m other" data-t="23.1" data-d=".4"><span class="avatar person" style="background:#6b5bd2">M</span><div class="bubble"><small>Meera</small>Cafés in Shillong too ☕</div></div>
+                  <div class="m bot" data-t="24.4" data-out="25.9" data-outd=".05" data-d=".4"><svg class="avatar" viewBox="0 0 100 100" aria-hidden="true"><use href="#myna-icon"/></svg><div class="bubble"><small>Mynna</small><span class="dots"><span></span><span></span><span></span></span></div></div>
+                  <div class="m bot" data-t="25.9" data-d=".3" data-fx="fade"><svg class="avatar" viewBox="0 0 100 100" aria-hidden="true"><use href="#myna-icon"/></svg><div class="bubble"><small>Mynna</small><span data-t="25.9" data-type="March is a good time for Meghalaya. For three days: Shillong first, Cherrapunji&#39;s falls next, then Dawki with Mawlynnong, about 3 hours out." data-cps="62"></span><div class="chips" data-t="28.3" data-d=".4"><span class="cite">Dawki · verified 2026-10</span><span class="cite">Mawlynnong · verified 2026-10</span><span class="cite">Cherrapunji · verified 2026-10</span></div></div></div>
+                  <div class="m sys" data-t="29.2" data-d=".35">Plan updated: 3 days, 6 stops</div>
                 </div></div>
-                <div class="starters" data-t="3.8" data-out="12.2" data-outd=".25" data-d=".5">
-                  <p>Mynna is a guide to Northeast India built from a curated set of notes. Check fees, permits and timings before you travel.</p>
-                  <div class="chips"><span>Plan 5 days in Meghalaya</span><span>Best time for Kaziranga</span><span>Permits for Arunachal</span></div>
-                </div>
                 <form>
-                  <div class="ta"><span class="ph" data-fx="none" data-out="10.0" data-outd=".05">Ask Mynna or plan with friends…</span><span class="typed" data-t="10.0" data-out="12.2" data-outd=".05" data-fx="none" data-type="Picked: Wildlife and nature, Food and markets" data-cps="38"></span></div>
-                  <span class="send" data-tw="s 1 .94 11.85 .1;s .94 1 11.95 .2">Send<i class="tap" data-fx="none" data-t="11.85" data-out="12.4" data-tw="s .4 1.25 11.85 .6;o .9 0 11.85 .6"></i></span>
+                  <div class="ta"><span class="ph" data-fx="none" data-out="18.0" data-outd=".05">Ask @Mynna…</span><span class="typed" data-t="18.0" data-out="20.2" data-outd=".05" data-fx="none" data-type="@Mynna can we fit Dawki in 3 days? A boat ride on that clear river!" data-cps="38"></span></div>
+                  <span class="send" data-tw="s 1 .94 19.85 .1;s .94 1 19.95 .2">Send<i class="tap" data-fx="none" data-t="19.85" data-out="20.4" data-tw="s .4 1.25 19.85 .6;o .9 0 19.85 .6"></i></span>
                 </form>
               </section>
 
               <!-- PLAN -->
-              <aside class="pane plan" data-t="22.7" data-d=".4" data-fx="fade">
-                <div class="pscroll" data-tw="y 0 -170 25.4 1.2;y -170 -430 27.0 1.3;y -430 -700 28.6 1.2;y -700 -862 30.4 .9">
-                  <h2>Shared plan <span class="ver"><span data-out="23.8" data-outd=".05">v1</span><span data-t="23.8" data-out="26.6" data-outd=".05" data-fx="none">v2</span><span data-t="26.6" data-fx="none">v3</span></span></h2>
+              <aside class="pane plan" data-t="30.7" data-d=".4" data-fx="fade">
+                <div class="pscroll" data-tw="y 0 -170 33.4 1.2;y -170 -430 35.0 1.3;y -430 -700 36.6 1.2;y -700 -862 38.4 .9">
+                  <h2>Shared plan <span class="ver"><span data-out="31.8" data-outd=".05">v1</span><span data-t="31.8" data-out="34.6" data-outd=".05" data-fx="none">v2</span><span data-t="34.6" data-fx="none">v3</span></span></h2>
                   <div class="seg"><span class="on">Overview</span><span>Edit</span></div>
-                  <p class="ovtitle" data-t="23.2">Our 3-day trip</p>
-                  <p class="ovsub" data-t="23.3">Northeast India · March</p>
-                  <div class="ovstats" data-t="23.5"><div class="ovstat"><b>3</b><span>Days</span></div><div class="ovstat"><b>2</b><span>Nights</span></div><div class="ovstat"><b>6</b><span>Stops</span></div><div class="ovstat"><b>~3.5h</b><span>Driving</span></div></div>
-                  <p class="ovroute" data-t="23.8"><b>Shillong</b><small>1 night</small><i>→</i><b>Cherrapunji</b><small>1 night</small><i>→</i><b>Dawki</b></p>
-                  <div class="ovbefore" data-t="24.2"><b>Before you go</b><ul><li>Drive times are estimates, not checked yet. Confirm road conditions the week you travel.</li></ul></div>
+                  <p class="ovtitle" data-t="31.2">Our 3-day trip</p>
+                  <p class="ovsub" data-t="31.3">Northeast India · March</p>
+                  <div class="ovstats" data-t="31.5"><div class="ovstat"><b>3</b><span>Days</span></div><div class="ovstat"><b>2</b><span>Nights</span></div><div class="ovstat"><b>6</b><span>Stops</span></div><div class="ovstat"><b>~3.5h</b><span>Driving</span></div></div>
+                  <p class="ovroute" data-t="31.8"><b>Shillong</b><small>1 night</small><i>→</i><b>Cherrapunji</b><small>1 night</small><i>→</i><b>Dawki</b></p>
+                  <div class="ovbefore" data-t="32.2"><b>Before you go</b><ul><li>Drive times are estimates, not checked yet. Confirm road conditions the week you travel.</li></ul></div>
 
-                  <section class="ovday" data-t="24.8"><div class="ovdh"><span class="ovn">1</span><span class="ovt"><b>Shillong</b><small>2 stops · sleep in Shillong</small></span><span class="ovch">▾</span></div><div class="ovbody">
-                    <div class="ovstop" data-t="25.2"><span class="ovnum">1</span><div><div class="ovsn">Ward&#39;s Lake</div><div class="ovchips"><span class="ovchip">Meghalaya</span><span class="ovchip">Added by Riya</span></div><div class="ovlinks"><a>Directions</a></div></div></div>
-                    <div class="ovstop" data-t="25.7"><span class="ovnum">2</span><div><div class="ovsn">Laitumkhrah café stroll</div><div class="ovchips"><span class="ovchip">Meghalaya</span><span class="ovchip">Added by Meera</span></div><div class="ovlinks"><a>Directions</a></div></div></div>
+                  <section class="ovday" data-t="32.8"><div class="ovdh"><span class="ovn">1</span><span class="ovt"><b>Shillong</b><small>2 stops · sleep in Shillong</small></span><span class="ovch">▾</span></div><div class="ovbody">
+                    <div class="ovstop" data-t="33.2"><span class="ovnum">1</span><div><div class="ovsn">Ward&#39;s Lake</div><div class="ovchips"><span class="ovchip">Meghalaya</span><span class="ovchip">Added by Riya</span></div><div class="ovlinks"><a>Directions</a></div></div></div>
+                    <div class="ovstop" data-t="33.7"><span class="ovnum">2</span><div><div class="ovsn">Laitumkhrah café stroll</div><div class="ovchips"><span class="ovchip">Meghalaya</span><span class="ovchip">Added by Meera</span></div><div class="ovlinks"><a>Directions</a></div></div></div>
                   </div></section>
 
-                  <section class="ovday" data-t="26.7"><div class="ovdh"><span class="ovn">2</span><span class="ovt"><b>Cherrapunji</b><small>2 stops · about 1.5h driving · sleep in Cherrapunji</small></span><span class="ovch">▾</span></div><div class="ovbody">
-                    <div class="ovstop" data-t="27.1"><span class="ovnum">3</span><div><div class="ovsn">Nohkalikai Falls</div><div class="ovchips"><span class="ovchip">Meghalaya</span></div><div class="ovlinks"><a>Directions</a></div></div></div>
-                    <div class="ovstop" data-t="27.6"><span class="ovnum">4</span><div><div class="ovsn">Seven Sisters Falls</div><div class="ovchips"><span class="ovchip">Meghalaya</span></div><div class="ovlinks"><a>Directions</a></div></div></div>
+                  <section class="ovday" data-t="34.7"><div class="ovdh"><span class="ovn">2</span><span class="ovt"><b>Cherrapunji</b><small>2 stops · about 1.5h driving · sleep in Cherrapunji</small></span><span class="ovch">▾</span></div><div class="ovbody">
+                    <div class="ovstop" data-t="35.1"><span class="ovnum">3</span><div><div class="ovsn">Nohkalikai Falls</div><div class="ovchips"><span class="ovchip">Meghalaya</span></div><div class="ovlinks"><a>Directions</a></div></div></div>
+                    <div class="ovstop" data-t="35.6"><span class="ovnum">4</span><div><div class="ovsn">Seven Sisters Falls</div><div class="ovchips"><span class="ovchip">Meghalaya</span></div><div class="ovlinks"><a>Directions</a></div></div></div>
                   </div></section>
 
-                  <section class="ovday" data-t="28.6"><div class="ovdh"><span class="ovn">3</span><span class="ovt"><b>Dawki &amp; Mawlynnong</b><small>2 stops · about 2h driving</small></span><span class="ovch">▾</span></div><div class="ovbody">
-                    <div class="ovstop" data-t="29.0"><span class="ovnum">5</span><div><div class="ovsn">Mawlynnong village</div><div class="ovchips"><span class="ovchip">Meghalaya</span></div><div class="ovlinks"><a>Directions</a></div></div></div>
-                    <div class="ovstop" data-t="29.5"><span class="ovnum">6</span><div><div class="ovsn">Dawki boat ride</div><div class="ovchips"><span class="ovchip">Meghalaya</span><span class="ovchip">Added by Arjun</span></div><div class="ovlinks"><a>Directions</a></div></div></div>
-                    <div class="ovheads" data-t="30.0"><b>Heads-up</b><p>Day 3 is a long drive. Check road and weather conditions before you go.</p></div>
+                  <section class="ovday" data-t="36.6"><div class="ovdh"><span class="ovn">3</span><span class="ovt"><b>Dawki &amp; Mawlynnong</b><small>2 stops · about 2h driving</small></span><span class="ovch">▾</span></div><div class="ovbody">
+                    <div class="ovstop" data-t="37.0"><span class="ovnum">5</span><div><div class="ovsn">Mawlynnong village</div><div class="ovchips"><span class="ovchip">Meghalaya</span></div><div class="ovlinks"><a>Directions</a></div></div></div>
+                    <div class="ovstop" data-t="37.5"><span class="ovnum">6</span><div><div class="ovsn">Dawki boat ride</div><div class="ovchips"><span class="ovchip">Meghalaya</span><span class="ovchip">Added by Arjun</span></div><div class="ovlinks"><a>Directions</a></div></div></div>
+                    <div class="ovheads" data-t="38.0"><b>Heads-up</b><p>Day 3 is a long drive. Check road and weather conditions before you go.</p></div>
                   </div></section>
-                  <p class="ovend" data-t="30.4">Verify before you travel. Roads, hours, permits and fees change. Mynna&#39;s notes are a guide, not a booking.</p>
-                  <div class="tools" data-t="30.6"><span class="ibtn"><svg class="ic" viewBox="0 0 24 24"><use href="#a-share"/></svg>Share</span><span class="ibtn" data-tw="s 1 .95 31.6 .1;s .95 1 31.7 .2"><svg class="ic" viewBox="0 0 24 24"><use href="#a-down"/></svg>Download plan<i class="tap" data-fx="none" data-t="31.6" data-out="32.2" data-tw="s .4 1.25 31.6 .6;o .9 0 31.6 .6"></i></span></div>
-                  <p class="disc" data-t="30.8">Mynna&#39;s permit, season, fee and safety information may be wrong or out of date. Check it with official or local sources before you travel.</p>
+                  <p class="ovend" data-t="38.4">Verify before you travel. Roads, hours, permits and fees change. Mynna&#39;s notes are a guide, not a booking.</p>
+                  <div class="tools" data-t="38.6"><span class="ibtn"><svg class="ic" viewBox="0 0 24 24"><use href="#a-share"/></svg>Share</span><span class="ibtn" data-tw="s 1 .95 39.6 .1;s .95 1 39.7 .2"><svg class="ic" viewBox="0 0 24 24"><use href="#a-down"/></svg>Download plan<i class="tap" data-fx="none" data-t="39.6" data-out="40.2" data-tw="s .4 1.25 39.6 .6;o .9 0 39.6 .6"></i></span></div>
+                  <p class="disc" data-t="38.8">Mynna&#39;s permit, season, fee and safety information may be wrong or out of date. Check it with official or local sources before you travel.</p>
                 </div>
               </aside>
             </main>
@@ -271,17 +278,17 @@
             </div>
 
             <!-- DOWNLOAD DIALOG (step 5) -->
-            <div class="backdrop" data-t="32.3" data-d=".3" data-out="37.4" data-fx="fade"></div>
-            <div class="dlg c" style="margin-top:-250px" data-t="32.4" data-d=".5" data-fx="pop" data-out="37.4">
+            <div class="backdrop" data-t="40.3" data-d=".3" data-out="45.4" data-fx="fade"></div>
+            <div class="dlg c" style="margin-top:-250px" data-t="40.4" data-d=".5" data-fx="pop" data-out="45.4">
               <h2>Download plan</h2>
-              <div class="btn" data-tw="s 1 .96 34.6 .1;s .96 1 34.7 .2">Print or save as PDF<i class="tap" data-fx="none" data-t="34.6" data-out="35.2" data-tw="s .4 1.25 34.6 .6;o .9 0 34.6 .6"></i></div>
+              <div class="btn" data-tw="s 1 .96 42.6 .1;s .96 1 42.7 .2">Print or save as PDF<i class="tap" data-fx="none" data-t="42.6" data-out="43.2" data-tw="s .4 1.25 42.6 .6;o .9 0 42.6 .6"></i></div>
               <p class="dlwhat">A clean, readable copy of the plan to read, print or send. Made on this device.</p>
               <div class="dlgrp"><b>Save trip file (to continue later)</b><p class="dlwhat">A file you can load with <b style="display:inline;font:700 13px system-ui;color:inherit">Continue a saved trip</b> to pick up where you left off.</p>
                 <div class="opt"><i></i><span>Include travellers&#39; names<small>Otherwise everyone appears as &quot;a traveller&quot;.</small></span></div>
                 <div class="btn alt">Save trip file</div></div>
               <div class="btn alt">Cancel</div>
             </div>
-            <i class="veil" data-fx="none" data-tw="o 1 0 0 .6;o 0 1 39.3 .6"></i>
+            <i class="veil" data-fx="none" data-tw="o 1 0 0 .6;o 0 1 47.3 .6"></i>
           </div>
         </div>
         </div>

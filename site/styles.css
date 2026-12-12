@@ -94,7 +94,7 @@ p{margin:0}a{color:inherit}
 /* ---------- demo ---------- */
 .demo{display:grid;grid-template-columns:1fr minmax(0,auto) 1fr;column-gap:10px;row-gap:14px;justify-items:center;align-items:center;width:100%;max-width:980px;margin-inline:auto}
 .journey{grid-column:1/-1;grid-row:1;position:relative;width:100%}
-.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);position:relative;z-index:1}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,1fr);position:relative;z-index:1}
 .steps li{display:flex;justify-content:center}
 .steps button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center;padding:0 6px;color:var(--mute)}
 .steps button:focus-visible{outline:3px solid var(--amber);outline-offset:4px;border-radius:12px}
@@ -112,9 +112,9 @@ p{margin:0}a{color:inherit}
 .steps li:last-child .num i{transform:rotate(45deg)}
 .steps li:last-child.done .num,.steps li:last-child.on .num{background:var(--amber);border-color:var(--amber);color:#fff;box-shadow:0 0 0 6px color-mix(in srgb,var(--amber2) 30%,transparent)}
 /* the route runs through the centres of the five columns (10% .. 90%); the part already travelled is drawn in amber like the hero's route */
-.trk,.trk-done{position:absolute;left:10%;top:18px;height:4px;border-radius:4px;pointer-events:none}
-.trk{width:80%;background:radial-gradient(circle,var(--line) 2px,transparent 2.6px) 0 50%/11px 4px repeat-x;filter:brightness(.92)}
-.trk-done{width:calc(80% * var(--p,0));background:radial-gradient(circle,var(--amber) 2.2px,transparent 2.8px) 0 50%/11px 4px repeat-x}
+.trk,.trk-done{position:absolute;left:8.333%;top:18px;height:4px;border-radius:4px;pointer-events:none}
+.trk{width:83.333%;background:radial-gradient(circle,var(--line) 2px,transparent 2.6px) 0 50%/11px 4px repeat-x;filter:brightness(.92)}
+.trk-done{width:calc(83.333% * var(--p,0));background:radial-gradient(circle,var(--amber) 2.2px,transparent 2.8px) 0 50%/11px 4px repeat-x}
 .trav{position:absolute;z-index:2;top:-76px;left:calc(10% + 80% * var(--p,0));width:78px;height:78px;margin-left:-39px;pointer-events:none}
 .trav-bird{width:100%;height:100%;display:block;overflow:visible;filter:drop-shadow(0 5px 5px rgba(0,0,0,.18))}
 .trav-bird g,.trav-bird path,.trav-bird circle{transform-box:fill-box}

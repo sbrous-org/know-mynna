@@ -115,8 +115,8 @@
   }
 
   /* ---- walkthrough player ---- */
-  var DEMO_LEN = 40;
-  var STEPS = [{ s: 0, e: 4.6, rest: 2.9 }, { s: 4.6, e: 10.4, rest: 10.2 }, { s: 10.4, e: 22.6, rest: 21.8 }, { s: 22.6, e: 30.6, rest: 30.5 }, { s: 30.6, e: 39.3, rest: 36.4 }];
+  var DEMO_LEN = 48;
+  var STEPS = [{ s: 0, e: 4.6, rest: 2.9 }, { s: 4.6, e: 10.4, rest: 10.2 }, { s: 10.4, e: 18.4, rest: 17.6 }, { s: 18.4, e: 30.6, rest: 29.8 }, { s: 30.6, e: 38.6, rest: 38.5 }, { s: 38.6, e: 47.3, rest: 44.4 }];
   var stepLis = [].slice.call(document.querySelectorAll("#steps li"));
   var playBtn = document.getElementById("playBtn"), demoEl = document.getElementById("demo");
   var fit = document.getElementById("phoneFit");
@@ -162,7 +162,7 @@
     var ph = T % 4.3, bl = ph < .16 ? 1 - .92 * Math.sin(Math.PI * ph / .16) : 1;
     p.eye.style.transform = "scale(1," + bl.toFixed(3) + ")";
     // she is only on stage while the loop plays: fade out at the very end, in at the start
-    flyer.box.style.opacity = (T > 39.4 ? clamp((40 - T) / .6) : T < .5 ? clamp(T / .5) : 1).toFixed(3);
+    flyer.box.style.opacity = (T > 47.4 ? clamp((48 - T) / .6) : T < .5 ? clamp(T / .5) : 1).toFixed(3);
   }
 
   var stepCap = document.getElementById("stepCap"), journey = document.getElementById("journey"), trav = document.getElementById("trav");
