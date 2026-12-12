@@ -42,7 +42,7 @@
   if (RAIL && window.MYNNA_PACKAGES) {
     RAIL.innerHTML = window.MYNNA_PACKAGES.map(function (p) {
       return '<article class="pk"><div class="pk-art">' + art(p) + '<span class="pk-days">' + p.days + " days</span></div>" +
-        '<div class="pk-body"><h3>' + esc(p.title) + '</h3><p class="route">' + esc(p.route) + '</p><p class="tag">' + esc(p.tag) + "</p><ul>" +
+        '<div class="pk-body"><h3>' + esc(p.title) + '</h3><p class="route">' + esc(p.route) + '</p><p class="tag">' + esc(p.tag) + "</p>" + (p.picks ? '<p class="picks">Mood filled in for you: ' + esc(p.picks) + "</p>" : "") + "<ul>" +
         p.highlights.map(function (h) { return '<li><svg class="ic" aria-hidden="true"><use href="#i-ok"/></svg><span>' + esc(h) + "</span></li>"; }).join("") +
         '</ul><div class="meta"><span class="pill">' + esc(p.season) + '</span><span class="pill">' + esc(p.level) + "</span>" +
         (p.note ? '<span class="pill w">' + esc(p.note) + "</span>" : "") + "</div>" +
