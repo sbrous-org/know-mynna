@@ -13,8 +13,8 @@
 .scr button{font:inherit;color:inherit;cursor:default}
 
 /* header */
-.scr header{display:flex;align-items:center;gap:6px;padding:34px 10px 8px;background:color-mix(in srgb,var(--card) 88%,transparent);border-bottom:1px solid var(--line);flex:none}
-.scr .brand{display:flex;align-items:center;gap:7px;padding:4px 8px 4px 4px;min-height:44px;border-radius:14px;font:600 18px/1 var(--font-d);color:var(--g);text-decoration:none}
+.scr header{display:flex;align-items:center;gap:6px;padding:34px 10px 8px;gap:8px;background:color-mix(in srgb,var(--card) 88%,transparent);border-bottom:1px solid var(--line);flex:none}
+.scr .brand{display:flex;align-items:center;gap:4px;padding:4px 4px 4px 2px;min-height:44px;border-radius:14px;font:600 18px/1 var(--font-d);color:var(--g);text-decoration:none}
 .scr .logo-bird{width:26px;height:26px}.scr .brand .chev{width:18px;height:18px;fill:currentColor}
 .scr .sp{flex:1}
 .scr .people{display:flex;align-items:center;padding:2px 2px 2px 10px;min-height:44px}
@@ -24,10 +24,11 @@
 .scr .av .crown{position:absolute;top:-9px;left:50%;transform:translateX(-50%);width:15px;height:15px;fill:#e8a30c}
 
 /* tabs (mobile layout) */
-.scr .tabs{display:flex;position:relative;background:color-mix(in srgb,var(--card) 88%,transparent);border-bottom:1px solid var(--line);flex:none}
-.scr .tabs span{flex:1;text-align:center;padding:11px 0;font:700 14px var(--font-d);color:var(--mute);min-height:44px}
-.scr .tabs span.on{color:var(--g)}
-.scr .tabs .ind{position:absolute;left:0;bottom:-1px;width:50%;height:3px;background:var(--g)}
+/* the Chat/Plan switch sits in the header on a phone, as in the app */
+.scr .tabs{display:flex;flex:1;min-width:0;position:relative;background:var(--soft);border-radius:14px;padding:0 2px;height:44px;align-items:stretch}
+.scr .tabs span{flex:1;display:flex;align-items:center;justify-content:center;text-align:center;font:700 14px var(--font-d);color:var(--mute);border-radius:12px;position:relative}
+.scr .tabs span.on{color:var(--g);background:var(--card);box-shadow:0 1px 3px rgba(0,0,0,.14)}
+
 .scr main{flex:1;min-height:0;position:relative;overflow:hidden}
 .scr .pane{position:absolute;inset:0;display:flex;flex-direction:column}
 
@@ -129,3 +130,24 @@
 .scr .opt small{display:block;color:var(--mute);font-size:12.5px;line-height:1.3}
 .scr .tap{position:absolute;z-index:40;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:rgba(232,130,12,.28);border:2px solid rgba(232,130,12,.85);pointer-events:none}
 .scr .veil{position:absolute;inset:0;background:var(--bg);z-index:60;pointer-events:none}
+
+/* the mood step (welcome card, mood bar): values copied from the app's frontend/app/css/app.css */
+.scr .mbar{display:flex;justify-content:space-between;align-items:center;padding:6px 14px;background:var(--soft);border-bottom:1px solid var(--line);font:600 12.5px var(--font-d);color:var(--g);flex:none}
+.scr .wcard{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 12px 12px;box-shadow:var(--shadow);align-self:stretch}
+.scr .wcard h2{font:600 20px/1.2 var(--font-d);color:var(--g);margin:0 0 4px}
+.scr .wcard .lead{margin:0;color:var(--mute);font-size:13px}
+.scr .wcard .mq{margin:12px 0 6px;font:600 13.5px var(--font-d)}
+.scr .wcard .mq small{font:400 11.5px system-ui,sans-serif;color:var(--mute);margin-left:4px}
+.scr .mtiles{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.scr .mtile{position:relative;display:flex;flex-direction:column;gap:2px;min-height:60px;padding:8px 9px;border:1.5px solid var(--line);border-radius:14px;background:var(--card);min-width:0}
+.scr .mtile b{font:600 13px/1.2 var(--font-d)}.scr .mtile span{font-size:11px;line-height:1.3;color:var(--mute)}
+.scr .mtile.on,.scr .mpill.on{border-color:var(--g);background:var(--soft);box-shadow:inset 0 0 0 1px var(--g)}
+.scr .mtile.on b::after{content:" \2713";color:var(--g)}
+.scr .mpills{display:flex;flex-wrap:wrap;gap:6px}
+.scr .mpill{position:relative;display:flex;align-items:center;min-height:38px;padding:0 13px;border:1.5px solid var(--line);border-radius:999px;background:var(--card);font-size:13px}
+.scr .mpill.on{font-weight:700}
+.scr .mrow2{display:flex;gap:8px}.scr .mfield{flex:1;font-size:11.5px;color:var(--mute)}
+.scr .mfield .sel{margin-top:3px;min-height:40px;padding:0 10px;border:1.5px solid var(--field);border-radius:12px;background:var(--card);color:var(--ink);font-size:14px;display:flex;align-items:center}
+.scr .go{position:relative;margin-top:12px;text-align:center;border-radius:16px;padding:13px;font:700 14.5px var(--font-d);color:var(--on-btn);background:linear-gradient(135deg,var(--btn1),var(--btn2));box-shadow:var(--shadow);opacity:.5}
+.scr .go.on{opacity:1}
+.scr .skip{margin:10px 0 0;text-align:center;font-size:12.5px;color:var(--mute);text-decoration:underline}
